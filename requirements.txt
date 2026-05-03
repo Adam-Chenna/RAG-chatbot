@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+groq
+requests
+python-dotenv
+pypdf
